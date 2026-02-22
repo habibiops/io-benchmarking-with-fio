@@ -1,0 +1,12 @@
+{
+  "benchmark_type": "time",
+  "volumes": ["/dev/vdb"],
+  "ioengines": ["libaio"],
+  "blocksize": ["4k", "64k", "1024k"],
+  "numjobs": [1],
+  "iodepths": [1],
+  "direct": [1],
+  "ramp_time": 5,
+  "runtime": [30],
+  "rw": ["read"]
+}
